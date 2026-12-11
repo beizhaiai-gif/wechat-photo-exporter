@@ -1,0 +1,39 @@
+name: "功能建议 / Feature Request"
+description: "想要新功能或改进"
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 先看一下红线
+
+        以下方向**不会**被接受，请不要提：
+        - 任何联网、上传、云同步、遥测功能
+        - 读取他人账号、绕过登录验证、远程读取
+        - 恢复已删除的聊天记录（本地不存在就救不回来）
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你遇到的实际问题
+      description: 先说场景，再说方案。不要说「加个 XX 按钮」，说「我每次要 XX 都得手动做 N 步」
+      placeholder: |
+        我想把某个群去年所有的图导出来，但现在只能一次选一个会话，
+        而且时间窗口切到「全部」之后列表很长，找那个群要翻很久。
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: 你希望怎么做
+    validations:
+      required: false
+
+  - type: textarea
+    id: alt
+    attributes:
+      label: 你试过的替代方案
+    validations:
+      required: false

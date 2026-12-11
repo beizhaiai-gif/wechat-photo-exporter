@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>微信图片整理 · 界面演示（假数据）</title>
+<!--
+  ============================================================
+  这是 README 截图用的演示页，全部为虚构数据：
+    - 昵称、群名、头像、图片内容均为生成，不含任何真实用户信息
+    - 静态 HTML，不连服务、不发请求
+  重新生成截图：
+    msedge --headless=new --window-size=1400,900 --screenshot=docs/screenshot.png docs/demo.html
+  ============================================================
+-->
+<style>
+  :root{
+    --bg:#0e1014; --panel:#161a20; --panel2:#1c212a; --panel3:#232a35;
+    --line:#272e39; --line2:#333c4a;
+    --text:#e8ecf2; --dim:#8992a3; --dim2:#69717f;
+    --accent:#07c160; --accent-d:#06a552; --warn:#e0a344; --danger:#e5534b;
+    --blue:#4a9eff;
+    --r:12px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    background:var(--bg);color:var(--text);
+    font:13.5px/1.55 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;overflow:hidden;
+    display:flex;flex-direction:column;
+  }
+  button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+  input,select{font-family:inherit;color:inherit;outline:none}
+
+  .top{
+    padding:14px 20px 12px;border-bottom:1px solid var(--line);
+    background:linear-gradient(180deg,#141821,#0e1014);
+    display:flex;align-items:center;gap:16px;flex-shrink:0;
+  }
+  .brand{display:flex;align-items:center;gap:10px}
+  .logo{width:32px;height:32px;border-radius:9px;flex-shrink:0;
+    background:linear-gradient(140deg,#07c160,#0a8f4c);
+    display:flex;align-items:center;justify-content:center;font-size:17px}
+  .brand h1{font-size:15px;font-weight:650;letter-spacing:.2px;line-height:1.2}
+  .brand p{font-size:11px;color:var(--dim2);margin-top:1px}
+  .grow{flex:1}
+  .btn{
+    padding:7px 14px;border-radius:9px;background:var(--panel2);
+    border:1px solid var(--line2);font-size:12.5px;color:var(--text);
+    transition:.15s;white-space:nowrap;
+  }
+  .seg{display:flex;gap:2px;padding:2px;border-radius:9px;background:var(--panel2);
+    border:1px solid var(--line2);flex-shrink:0}
+  .seg button{padding:5px 10px;border-radius:7px;font-size:12px;color:var(--dim);
+    transition:.12s;white-space:nowrap}
+  .seg button.on{background:rgba(7,193,96,.16);color:#5adaa0;font-weight:600;
+    box-shadow:0 0 0 1px rgba(7,193,96,.35) inset}
+
+  .accts{display:flex;gap:10px;padding:12px 20px;overflow-x:auto;flex-shrink:0;
+    border-bottom:1px solid var(--line);background:#0f1319}
+  .acct{
+    display:flex;align-items:center;gap:10px;padding:8px 14px 8px 9px;
+    border-radius:11px;border:1px solid var(--line);background:var(--panel);
+    cursor:pointer;transition:.15s;flex-shrink:0;position:relative;
+  }
+  .acct.on{border-color:var(--accent);background:#101c15;
+    box-shadow:0 0 0 1px rgba(7,193,96,.25) inset}
+  .acct.off{opacity:.5}
+  .av{width:34px;height:34px;border-radius:8px;object-fit:cover;flex-shrink:0;
+    background:linear-gradient(140deg,#2b3340,#1c222b);
+    display:flex;align-items:center;justify-content:center;
+    font-size:14px;font-weight:600;color:#8fa0b5;overflow:hidden}
+  .acct .nm{font-size:13px;font-weight:600;line-height:1.25;max-width:150px;
+    overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .acct .meta{font-size:10.5px;color:var(--dim2);line-height:1.3}
+  .acct .badge{position:absolute;top:-6px;right:-6px;font-size:9.5px;padding:1px 6px;
+    border-radius:8px;background:var(--warn);color:#241703;font-weight:700}
+
+  .bar{display:flex;gap:8px;align-items:center;padding:10px 20px;flex-shrink:0;
+    border-bottom:1px solid var(--line);background:var(--panel)}
+  .search{flex:0 0 260px;position:relative}
+  .search input{width:100%;padding:7px 11px 7px 30px;border-radius:9px;
+    background:var(--panel2);border:1px solid var(--line2);font-size:12.5px}
+  .search i{position:absolute;left:10px;top:7px;color:var(--dim2);font-style:normal;font-size:12px}
+  select.sel{padding:7px 10px;border-radius:9px;background:var(--panel2);
+    border:1px solid var(--line2);font-size:12.5px;cursor:pointer}
+  .chk{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--dim);
+    user-select:none;padding:0 4px}
+  .chk input{accent-color:var(--accent)}
+  .cnt{font-size:11.5px;color:var(--dim2);margin-left:auto}
+
+  .main{flex:1;display:flex;min-height:0}
+  .list{flex:0 0 380px;overflow-y:auto;border-right:1px solid var(--line);
+    background:#0f1319}
+  .row{padding:10px 14px;border-bottom:1px solid #171c24;cursor:pointer;
+    display:flex;gap:10px;align-items:center;transition:.12s}
+  .row.on{background:#12241a;border-left:2px solid var(--accent);padding-left:12px}
+  .row .ic{width:32px;height:32px;border-radius:8px;flex-shrink:0;
+    display:flex;align-items:center;justify-content:center;font-size:14px;overflow:hidden}
+  .ic.g{background:#2a2033;color:#b98ce0}
+  .ic.f{background:#1b2a33;color:#6fb8e0}
+  .ic.o{background:#2e2a1b;color:#d6bd6a}
+  .row .txt{flex:1;min-width:0}
+  .row .n{font-size:13px;font-weight:550;white-space:nowrap;overflow:hidden;
+    text-overflow:ellipsis;line-height:1.35}
+  .row .s{font-size:10.5px;color:var(--dim2);margin-top:2px;display:flex;gap:9px}
+  .row .s em{font-style:normal;color:var(--dim)}
+  .row .s em.v{color:#c48ce0}
+  .row .t{font-size:10px;color:var(--dim2);flex-shrink:0;text-align:right}
+  .lgrp{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:8px;
+    padding:7px 14px;background:#141922;border-bottom:1px solid #1a2029;
+    font-size:11.5px;color:var(--dim);font-weight:600;letter-spacing:.3px}
+  .lgrp i{margin-left:auto;font-style:normal;font-size:10.5px;color:var(--dim2);
+    background:#1e2530;padding:1px 7px;border-radius:7px}
+  .lgrp.mid{border-top:1px solid var(--line)}
+
+  .detail{flex:1;overflow-y:auto;padding:20px 24px 40px;min-width:0}
+  .hd{display:flex;gap:14px;align-items:flex-start;margin-bottom:16px}
+  .hd .av{width:52px;height:52px;border-radius:12px;font-size:20px}
+  .hd h2{font-size:17px;font-weight:650;line-height:1.3;word-break:break-all}
+  .hd .sub{font-size:11.5px;color:var(--dim2);margin-top:3px;
+    display:flex;gap:12px;flex-wrap:wrap}
+  .hd .sub b{color:var(--dim);font-weight:600}
+  .tag{font-size:10px;padding:1.5px 7px;border-radius:6px;background:var(--panel3);
+    color:var(--dim);vertical-align:middle;margin-left:6px;font-weight:600}
+  .tag.g{background:#2a2033;color:#b98ce0}
+
+  .daysec{margin-top:14px;padding-top:4px;border-top:1px solid #1d232c}
+  .daysec:first-of-type{border-top:none;margin-top:4px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));
+    gap:8px;margin-top:8px}
+  .cell{position:relative;cursor:pointer;border-radius:8px;overflow:hidden;
+    aspect-ratio:1/1;background:var(--panel2);border:1px solid var(--line)}
+  .cell img{width:100%;height:100%;object-fit:cover;display:block}
+  .cell.bad::after{content:"无预览";position:absolute;inset:0;display:flex;
+    align-items:center;justify-content:center;font-size:10.5px;color:var(--dim2)}
+  .cell .tick{position:absolute;top:6px;left:6px;width:20px;height:20px;z-index:2;
+    border-radius:6px;border:2px solid rgba(255,255,255,.85);background:rgba(0,0,0,.35);
+    display:flex;align-items:center;justify-content:center;font-size:12px;color:#fff;
+    transition:.12s;opacity:.55}
+  .cell.sel{box-shadow:0 0 0 2px var(--accent);border-color:transparent}
+  .cell.sel .tick{background:var(--accent);border-color:var(--accent);opacity:1}
+  .daybar{display:flex;align-items:center;gap:10px;padding:4px 0;
+    position:sticky;top:-1px;z-index:3;background:var(--bg)}
+  .daybar .d{font-size:13px;font-weight:650;color:var(--text)}
+  .daybar .dc{font-size:11px;color:var(--dim2)}
+  .daybar .line{flex:1;height:1px;background:var(--line)}
+
+  .selbar{display:flex;align-items:center;gap:10px;padding:10px 12px;margin:6px 0 0;
+    background:var(--panel2);border:1px solid var(--line);border-radius:10px}
+  .selbar .cnt{font-size:12px;color:var(--dim)}
+  .selbar .cnt b{color:var(--accent);font-weight:650}
+  .selbar .sp{flex:1}
+
+  .exp{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+    padding:14px;margin-top:18px}
+  .exp .line{display:flex;gap:8px;align-items:center}
+  .exp input{flex:1;padding:8px 11px;border-radius:9px;background:var(--panel2);
+    border:1px solid var(--line2);font-size:12px;color:var(--dim)}
+  .exp .hint{font-size:11px;color:var(--dim2);margin-top:8px;line-height:1.6}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="brand">
+    <div class="logo">🖼</div>
+    <div>
+      <h1>微信图片整理</h1>
+      <p>同步完成 · 近3天</p>
+    </div>
+  </div>
+  <div class="grow"></div>
+  <div class="seg">
+    <button class="on">近3天</button>
+    <button>近7天</button>
+    <button>近1月</button>
+    <button>近3月</button>
+    <button>全部</button>
+  </div>
+  <button class="btn">同步最新</button>
+</div>
+
+<div class="accts">
+  <div class="acct">
+    <div class="av">全</div>
+    <div>
+      <div class="nm">全部账号</div>
+      <div class="meta">2 个账号 · 14 个会话</div>
+    </div>
+  </div>
+  <div class="acct on">
+    <div class="av">A</div>
+    <div>
+      <div class="nm">演示微信 A</div>
+      <div class="meta">9 个会话 · 631 图 · 18 视频</div>
+    </div>
+  </div>
+  <div class="acct off">
+    <div class="av">B</div>
+    <div>
+      <div class="nm">演示微信 B</div>
+      <div class="meta">未登录，需打开微信登录后同步</div>
+    </div>
+    <span class="badge">未登录</span>
+  </div>
+</div>
+
+<div class="bar">
+  <div class="search"><i>⌕</i><input placeholder="搜索好友 / 群名"></div>
+  <select class="sel">
+    <option>全部类型</option>
+  </select>
+  <label class="chk"><input type="checkbox" checked> 仅有图片/视频</label>
+  <span class="cnt">共 9 个（好友 4 · 群聊 5）</span>
+</div>
+
+<div class="main">
+  <div class="list" id="list"></div>
+
+  <div class="detail">
+    <div class="hd">
+      <div class="av">群</div>
+      <div>
+        <h2>产品需求讨论群<span class="tag g">群聊</span></h2>
+        <div class="sub">
+          <span><b>42</b> 张图</span>
+          <span><b>3</b> 个视频</span>
+          <span>共 <b>28.4 MB</b></span>
+          <span>最后活跃 12-09 18:22</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="selbar">
+      <span class="cnt">已选 <b>3</b> 张</span>
+      <span class="sp"></span>
+      <button class="btn">全选</button>
+      <button class="btn">清空</button>
+    </div>
+
+    <div class="daysec">
+      <div class="daybar">
+        <span class="d">2026-12-09</span>
+        <span class="dc">18 张</span>
+        <span class="line"></span>
+      </div>
+      <div class="grid" id="g1"></div>
+    </div>
+
+    <div class="daysec">
+      <div class="daybar">
+        <span class="d">2026-12-08</span>
+        <span class="dc">14 张</span>
+        <span class="line"></span>
+      </div>
+      <div class="grid" id="g2"></div>
+    </div>
+
+    <div class="daysec">
+      <div class="daybar">
+        <span class="d">2026-12-07</span>
+        <span class="dc">10 张</span>
+        <span class="line"></span>
+      </div>
+      <div class="grid" id="g3"></div>
+    </div>
+
+    <div class="exp">
+      <div class="line">
+        <input value="D:\导出\产品需求讨论群" readonly>
+        <button class="btn">选择目录</button>
+        <button class="btn pri" style="background:var(--accent);border-color:var(--accent);
+          color:#04220f;font-weight:600">导出原图 + 视频</button>
+      </div>
+      <div class="hint">不勾选 → 导出该会话全部原图与视频；勾选 → 只导出选中的图片（不含视频）</div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ---- 全部为虚构数据 ---- */
+
+// 生成一张假的"照片"：渐变底 + 抽象图形，纯 SVG data URI
+function fakePhoto(seed, w, h){
+  const hues = [
+    [205, 32], [28, 45], [150, 28], [265, 30], [12, 40], [190, 26]
+  ];
+  const [h1, s1] = hues[seed % hues.length];
+  const h2 = (h1 + 40 + (seed * 17) % 90) % 360;
+  const shapes = [];
+  const n = 2 + (seed % 3);
+  for (let i = 0; i < n; i++){
+    const cx = ((seed * 37 + i * 53) % 100) / 100 * w;
+    const cy = ((seed * 61 + i * 29) % 100) / 100 * h;
+    const r  = (18 + (seed * 13 + i * 21) % 34) / 100 * Math.min(w, h);
+    shapes.push(`<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${r.toFixed(1)}"
+      fill="hsl(${(h2 + i * 25) % 360},${45 + i * 8}%,${52 + i * 6}%)" opacity="0.55"/>`);
+  }
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(${h1},${s1}%,34%)"/>
+      <stop offset="1" stop-color="hsl(${h2},${s1 + 10}%,20%)"/>
+    </linearGradient></defs>
+    <rect width="100%" height="100%" fill="url(#g)"/>
+    ${shapes.join('')}
+  </svg>`;
+  return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
+}
+
+function fillGrid(id, count, seeds, selIdx){
+  const box = document.getElementById(id);
+  let html = '';
+  for (let i = 0; i < count; i++){
+    const seed = seeds[i];
+    const sel = selIdx.includes(i) ? ' sel' : '';
+    html += `<div class="cell${sel}">
+      <div class="tick">✓</div>
+      <img src="${fakePhoto(seed, 224, 224)}" alt="">
+    </div>`;
+  }
+  box.innerHTML = html;
+}
+
+// 会话列表（虚构）
+const friends = [
+  ['张三', 6, 0, '2.1 MB', '18:22'],
+  ['李四', 3, 0, '964 KB', '17:05'],
+  ['产品-小林', 9, 1, '4.7 MB', '15:41'],
+  ['陈工', 2, 0, '612 KB', '11:30'],
+];
+const groups = [
+  ['产品需求讨论群', 42, 3, '28.4 MB', '18:22'],
+  ['前端技术交流', 21, 0, '9.8 MB', '14:07'],
+  ['家庭群', 12, 2, '15.2 MB', '09:55'],
+  ['周末爬山小队', 8, 1, '6.3 MB', '昨天'],
+  ['公司通知群', 4, 0, '1.2 MB', '昨天'],
+];
+
+function rows(arr, icon, cls){
+  return arr.map(([name, img, vid, size, time], idx) => {
+    const on = (name === '产品需求讨论群') ? ' on' : '';
+    const media = [
+      img ? `<em>🖼 ${img}</em>` : '',
+      vid ? `<em class="v">🎬 ${vid}</em>` : '',
+      `<em>${size}</em>`
+    ].join('');
+    return `<div class="row${on}">
+      <div class="ic ${cls}">${icon}</div>
+      <div class="txt">
+        <div class="n">${name}</div>
+        <div class="s">${media}</div>
+      </div>
+      <div class="t">${time}</div>
+    </div>`;
+  }).join('');
+}
+
+document.getElementById('list').innerHTML =
+  `<div class="lgrp">👤 好友<i>${friends.length}</i></div>` +
+  rows(friends, '👤', 'f') +
+  `<div class="lgrp mid">👥 群聊<i>${groups.length}</i></div>` +
+  rows(groups, '👥', 'g');
+
+fillGrid('g1', 10, [3,11,7,19,5,23,2,14,9,21], [1,4]);
+fillGrid('g2', 9,  [6,13,8,17,4,25,1,10,16], []);
+fillGrid('g3', 8,  [22,5,12,18,3,15,20,7], []);
+</script>
+</body>
+</html>

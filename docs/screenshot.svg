@@ -1,0 +1,477 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980">
+<rect x="0.0" y="0.0" width="1400.0" height="980.0" fill="#0e1014"/>
+<rect x="0.0" y="0.0" width="1400.0" height="60.0" fill="#141821"/>
+<line x1="0.0" y1="60.0" x2="1400.0" y2="60.0" stroke="#272e39" stroke-width="1"/>
+<linearGradient id="logoGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07c160"/><stop offset="1" stop-color="#0a8f4c"/></linearGradient>
+<rect x="20.0" y="14.0" width="32.0" height="32.0" rx="9" fill="url(#logoGrad)"/>
+<rect x="29" y="22.5" width="14" height="12.5" rx="2.2" fill="none" stroke="#04220f" stroke-width="1.6"/>
+<circle cx="33.3" cy="26.6" r="1.5" fill="#04220f"/>
+<path d="M29.7 33.4 l4.2-4.4 l3 3.2 l2.2-2.2 l3.4 3.4" fill="none" stroke="#04220f" stroke-width="1.5" stroke-linecap="round"/>
+<text x="62.0" y="27.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="15" fill="#e8ecf2" font-weight="650">微信图片整理</text>
+<text x="62.0" y="44.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="11" fill="#69717f" font-weight="400">同步完成 · 近3天</text>
+<rect x="982.0" y="15.0" width="290.0" height="30.0" rx="9" fill="#1c212a" stroke="#333c4a" stroke-width="1"/>
+<rect x="984.0" y="17.0" width="58.0" height="26.0" rx="7" fill="rgba(7,193,96,0.16)"/>
+<rect x="984.0" y="17.0" width="58.0" height="26.0" rx="7" fill="none" stroke="rgba(7,193,96,0.35)" stroke-width="1"/>
+<text x="1013.0" y="31.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="12" fill="#5adaa0" font-weight="600" text-anchor="middle">近3天</text>
+<text x="1073.0" y="31.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="12" fill="#8992a3" font-weight="400" text-anchor="middle">近7天</text>
+<text x="1133.0" y="31.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="12" fill="#8992a3" font-weight="400" text-anchor="middle">近1月</text>
+<text x="1193.0" y="31.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="12" fill="#8992a3" font-weight="400" text-anchor="middle">近3月</text>
+<text x="1247.0" y="31.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="12" fill="#8992a3" font-weight="400" text-anchor="middle">全部</text>
+<rect x="1294.0" y="15.0" width="86.0" height="30.0" rx="9" fill="#1c212a" stroke="#333c4a" stroke-width="1"/>
+<text x="1337.0" y="31.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="12.5" fill="#e8ecf2" font-weight="400" text-anchor="middle">同步最新</text>
+<rect x="0.0" y="60.0" width="1400.0" height="70.0" fill="#0f1319"/>
+<line x1="0.0" y1="130.0" x2="1400.0" y2="130.0" stroke="#272e39" stroke-width="1"/>
+<rect x="20.0" y="70.0" width="152.0" height="50.0" rx="11" fill="#161a20" stroke="#272e39" stroke-width="1"/>
+<rect x="29.0" y="78.0" width="34.0" height="34.0" rx="8" fill="#232a35"/>
+<text x="46.0" y="96.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="14" fill="#8fa0b5" font-weight="600" text-anchor="middle">全</text>
+<text x="73.0" y="90.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="13" fill="#e8ecf2" font-weight="600">全部账号</text>
+<text x="73.0" y="106.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#69717f" font-weight="400">2 个账号 · 14 个会话</text>
+<rect x="186.0" y="70.0" width="226.0" height="50.0" rx="11" fill="#101c15" stroke="#07c160" stroke-width="1"/>
+<rect x="195.0" y="78.0" width="34.0" height="34.0" rx="8" fill="#1f4d33"/>
+<text x="212.0" y="96.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="14" fill="#5adaa0" font-weight="600" text-anchor="middle">A</text>
+<text x="239.0" y="90.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="13" fill="#e8ecf2" font-weight="600">演示微信 A</text>
+<text x="239.0" y="106.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#69717f" font-weight="400">9 个会话 · 631 图 · 18 视频</text>
+<rect x="426.0" y="70.0" width="250.0" height="50.0" rx="11" fill="#161a20" stroke="#272e39" stroke-width="1"/>
+<rect x="435.0" y="78.0" width="34.0" height="34.0" rx="8" fill="#232a35"/>
+<text x="452.0" y="96.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="14" fill="#8fa0b5" font-weight="600" text-anchor="middle">B</text>
+<text x="479.0" y="90.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="13" fill="#e8ecf2" font-weight="600" opacity="0.55">演示微信 B</text>
+<text x="479.0" y="106.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#69717f" font-weight="400" opacity="0.55">未登录，需打开微信登录后同步</text>
+<text x="664.0" y="70.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="9.5" fill="#e0a344" font-weight="700" text-anchor="end">未登录</text>
+<rect x="0.0" y="130.0" width="1400.0" height="50.0" fill="#161a20"/>
+<line x1="0.0" y1="180.0" x2="1400.0" y2="180.0" stroke="#272e39" stroke-width="1"/>
+<rect x="20.0" y="139.0" width="260.0" height="32.0" rx="9" fill="#1c212a" stroke="#333c4a" stroke-width="1"/>
+<circle cx="38.0" cy="155.0" r="4.6" fill="none" stroke="#69717f" stroke-width="1.5"/>
+<line x1="41.4" y1="158.4" x2="44.6" y2="161.6" stroke="#69717f" stroke-width="1.5" stroke-linecap="round"/>
+<text x="58.0" y="155.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="12.5" fill="#69717f" font-weight="400">搜索好友 / 群名</text>
+<rect x="292.0" y="139.0" width="108.0" height="32.0" rx="9" fill="#1c212a" stroke="#333c4a" stroke-width="1"/>
+<text x="306.0" y="155.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="12.5" fill="#e8ecf2" font-weight="400">全部类型</text>
+<text x="384.0" y="155.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="9" fill="#69717f" font-weight="400" text-anchor="middle">▾</text>
+<rect x="420.0" y="146.0" width="13.0" height="13.0" rx="3" fill="#07c160"/>
+<path d="M422.6 152.4 l2.4 2.4 l4.4-4.8" fill="none" stroke="#04220f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="442.0" y="155.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="12.5" fill="#8992a3" font-weight="400">仅有图片/视频</text>
+<text x="1380.0" y="155.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="11.5" fill="#69717f" font-weight="400" text-anchor="end">共 9 个（好友 4 · 群聊 5）</text>
+<rect x="0.0" y="180.0" width="380.0" height="800.0" fill="#0f1319"/>
+<line x1="380.0" y1="180.0" x2="380.0" y2="180.0" stroke="#272e39" stroke-width="1"/>
+<rect x="0.0" y="180.0" width="380.0" height="32.0" fill="#141922"/>
+<line x1="0.0" y1="180.0" x2="380.0" y2="180.0" stroke="#1a2029" stroke-width="1"/>
+<text x="14.0" y="196.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="11.5" fill="#8992a3" font-weight="600" letter-spacing="0.3">👤 好友</text>
+<rect x="336.0" y="188.0" width="28.0" height="16.0" rx="7" fill="#1e2530"/>
+<text x="350.0" y="196.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#69717f" font-weight="400" text-anchor="middle">4</text>
+<line x1="0.0" y1="269.0" x2="380.0" y2="269.0" stroke="#171c24" stroke-width="1"/>
+<rect x="14.0" y="224.0" width="32.0" height="32.0" rx="8" fill="#1b2a33"/>
+<text x="30.0" y="240.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="14" fill="#6fb8e0" font-weight="400" text-anchor="middle">👤</text>
+<text x="56.0" y="236.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="13" fill="#e8ecf2" font-weight="550">张三</text>
+<text x="56.0" y="253.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#8992a3" font-weight="400">🖼 6</text>
+<text x="122.0" y="253.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#69717f" font-weight="400">2.1 MB</text>
+<text x="366.0" y="234.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10" fill="#69717f" font-weight="400" text-anchor="end">18:22</text>
+<line x1="0.0" y1="326.0" x2="380.0" y2="326.0" stroke="#171c24" stroke-width="1"/>
+<rect x="14.0" y="281.0" width="32.0" height="32.0" rx="8" fill="#1b2a33"/>
+<text x="30.0" y="297.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="14" fill="#6fb8e0" font-weight="400" text-anchor="middle">👤</text>
+<text x="56.0" y="293.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="13" fill="#e8ecf2" font-weight="550">李四</text>
+<text x="56.0" y="310.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#8992a3" font-weight="400">🖼 3</text>
+<text x="122.0" y="310.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#69717f" font-weight="400">964 KB</text>
+<text x="366.0" y="291.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10" fill="#69717f" font-weight="400" text-anchor="end">17:05</text>
+<line x1="0.0" y1="383.0" x2="380.0" y2="383.0" stroke="#171c24" stroke-width="1"/>
+<rect x="14.0" y="338.0" width="32.0" height="32.0" rx="8" fill="#1b2a33"/>
+<text x="30.0" y="354.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="14" fill="#6fb8e0" font-weight="400" text-anchor="middle">👤</text>
+<text x="56.0" y="350.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="13" fill="#e8ecf2" font-weight="550">产品-小林</text>
+<text x="56.0" y="367.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#8992a3" font-weight="400">🖼 9  🎬 1</text>
+<text x="122.0" y="367.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#69717f" font-weight="400">4.7 MB</text>
+<text x="366.0" y="348.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10" fill="#69717f" font-weight="400" text-anchor="end">15:41</text>
+<line x1="0.0" y1="440.0" x2="380.0" y2="440.0" stroke="#171c24" stroke-width="1"/>
+<rect x="14.0" y="395.0" width="32.0" height="32.0" rx="8" fill="#1b2a33"/>
+<text x="30.0" y="411.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="14" fill="#6fb8e0" font-weight="400" text-anchor="middle">👤</text>
+<text x="56.0" y="407.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="13" fill="#e8ecf2" font-weight="550">陈工</text>
+<text x="56.0" y="424.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#8992a3" font-weight="400">🖼 2</text>
+<text x="122.0" y="424.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#69717f" font-weight="400">612 KB</text>
+<text x="366.0" y="405.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10" fill="#69717f" font-weight="400" text-anchor="end">11:30</text>
+<rect x="0.0" y="440.0" width="380.0" height="32.0" fill="#141922"/>
+<line x1="0.0" y1="440.0" x2="380.0" y2="440.0" stroke="#1a2029" stroke-width="1"/>
+<line x1="0.0" y1="440.0" x2="380.0" y2="440.0" stroke="#272e39" stroke-width="1"/>
+<text x="14.0" y="456.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="11.5" fill="#8992a3" font-weight="600" letter-spacing="0.3">👥 群聊</text>
+<rect x="336.0" y="448.0" width="28.0" height="16.0" rx="7" fill="#1e2530"/>
+<text x="350.0" y="456.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#69717f" font-weight="400" text-anchor="middle">7</text>
+<rect x="0.0" y="472.0" width="380.0" height="57.0" fill="#12241a"/>
+<rect x="0.0" y="472.0" width="2.0" height="57.0" fill="#07c160"/>
+<line x1="0.0" y1="529.0" x2="380.0" y2="529.0" stroke="#171c24" stroke-width="1"/>
+<rect x="12.0" y="484.0" width="32.0" height="32.0" rx="8" fill="#2a2033"/>
+<text x="28.0" y="500.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="14" fill="#b98ce0" font-weight="400" text-anchor="middle">👥</text>
+<text x="54.0" y="496.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="13" fill="#e8ecf2" font-weight="550">产品需求讨论群</text>
+<text x="54.0" y="513.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#8992a3" font-weight="400">🖼 42  🎬 3</text>
+<text x="120.0" y="513.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#69717f" font-weight="400">28.4 MB</text>
+<text x="366.0" y="494.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10" fill="#69717f" font-weight="400" text-anchor="end">18:22</text>
+<line x1="0.0" y1="586.0" x2="380.0" y2="586.0" stroke="#171c24" stroke-width="1"/>
+<rect x="14.0" y="541.0" width="32.0" height="32.0" rx="8" fill="#2a2033"/>
+<text x="30.0" y="557.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="14" fill="#b98ce0" font-weight="400" text-anchor="middle">👥</text>
+<text x="56.0" y="553.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="13" fill="#e8ecf2" font-weight="550">前端技术交流</text>
+<text x="56.0" y="570.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#8992a3" font-weight="400">🖼 21</text>
+<text x="122.0" y="570.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#69717f" font-weight="400">9.8 MB</text>
+<text x="366.0" y="551.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10" fill="#69717f" font-weight="400" text-anchor="end">14:07</text>
+<line x1="0.0" y1="643.0" x2="380.0" y2="643.0" stroke="#171c24" stroke-width="1"/>
+<rect x="14.0" y="598.0" width="32.0" height="32.0" rx="8" fill="#2a2033"/>
+<text x="30.0" y="614.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="14" fill="#b98ce0" font-weight="400" text-anchor="middle">👥</text>
+<text x="56.0" y="610.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="13" fill="#e8ecf2" font-weight="550">家庭群</text>
+<text x="56.0" y="627.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#8992a3" font-weight="400">🖼 12  🎬 2</text>
+<text x="122.0" y="627.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#69717f" font-weight="400">15.2 MB</text>
+<text x="366.0" y="608.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10" fill="#69717f" font-weight="400" text-anchor="end">09:55</text>
+<line x1="0.0" y1="700.0" x2="380.0" y2="700.0" stroke="#171c24" stroke-width="1"/>
+<rect x="14.0" y="655.0" width="32.0" height="32.0" rx="8" fill="#2a2033"/>
+<text x="30.0" y="671.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="14" fill="#b98ce0" font-weight="400" text-anchor="middle">👥</text>
+<text x="56.0" y="667.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="13" fill="#e8ecf2" font-weight="550">周末爬山小队</text>
+<text x="56.0" y="684.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#8992a3" font-weight="400">🖼 8  🎬 1</text>
+<text x="122.0" y="684.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#69717f" font-weight="400">6.3 MB</text>
+<text x="366.0" y="665.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10" fill="#69717f" font-weight="400" text-anchor="end">昨天</text>
+<line x1="0.0" y1="757.0" x2="380.0" y2="757.0" stroke="#171c24" stroke-width="1"/>
+<rect x="14.0" y="712.0" width="32.0" height="32.0" rx="8" fill="#2a2033"/>
+<text x="30.0" y="728.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="14" fill="#b98ce0" font-weight="400" text-anchor="middle">👥</text>
+<text x="56.0" y="724.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="13" fill="#e8ecf2" font-weight="550">公司通知群</text>
+<text x="56.0" y="741.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#8992a3" font-weight="400">🖼 4</text>
+<text x="122.0" y="741.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#69717f" font-weight="400">1.2 MB</text>
+<text x="366.0" y="722.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10" fill="#69717f" font-weight="400" text-anchor="end">昨天</text>
+<line x1="0.0" y1="814.0" x2="380.0" y2="814.0" stroke="#171c24" stroke-width="1"/>
+<rect x="14.0" y="769.0" width="32.0" height="32.0" rx="8" fill="#2a2033"/>
+<text x="30.0" y="785.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="14" fill="#b98ce0" font-weight="400" text-anchor="middle">👥</text>
+<text x="56.0" y="781.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="13" fill="#e8ecf2" font-weight="550">设计稿评审</text>
+<text x="56.0" y="798.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#8992a3" font-weight="400">🖼 17  🎬 1</text>
+<text x="122.0" y="798.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#69717f" font-weight="400">11.6 MB</text>
+<text x="366.0" y="779.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10" fill="#69717f" font-weight="400" text-anchor="end">周一</text>
+<line x1="0.0" y1="871.0" x2="380.0" y2="871.0" stroke="#171c24" stroke-width="1"/>
+<rect x="14.0" y="826.0" width="32.0" height="32.0" rx="8" fill="#2a2033"/>
+<text x="30.0" y="842.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="14" fill="#b98ce0" font-weight="400" text-anchor="middle">👥</text>
+<text x="56.0" y="838.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="13" fill="#e8ecf2" font-weight="550">老同学</text>
+<text x="56.0" y="855.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#8992a3" font-weight="400">🖼 5</text>
+<text x="122.0" y="855.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10.5" fill="#69717f" font-weight="400">3.2 MB</text>
+<text x="366.0" y="836.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10" fill="#69717f" font-weight="400" text-anchor="end">周一</text>
+<rect x="404.0" y="200.0" width="52.0" height="52.0" rx="12" fill="#2a2033"/>
+<text x="430.0" y="227.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="20" fill="#b98ce0" font-weight="400" text-anchor="middle">群</text>
+<text x="470.0" y="219.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="17" fill="#e8ecf2" font-weight="650">产品需求讨论群</text>
+<rect x="596.0" y="205.0" width="36.0" height="17.0" rx="6" fill="#2a2033"/>
+<text x="614.0" y="214.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="10" fill="#b98ce0" font-weight="600" text-anchor="middle">群聊</text>
+<text x="470.0" y="240.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="11.5" fill="#69717f" font-weight="400">42 张图</text>
+<text x="524.0" y="240.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="11.5" fill="#69717f" font-weight="400">3 个视频</text>
+<text x="590.0" y="240.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="11.5" fill="#69717f" font-weight="400">共 28.4 MB</text>
+<text x="676.0" y="240.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="11.5" fill="#69717f" font-weight="400">最后活跃 12-09 18:22</text>
+<rect x="404.0" y="272.0" width="972.0" height="44.0" rx="10" fill="#1c212a" stroke="#272e39" stroke-width="1"/>
+<text x="418.0" y="295.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="12" fill="#8992a3" font-weight="400">已选 3 张</text>
+<rect x="1264.0" y="280.0" width="52.0" height="28.0" rx="9" fill="#1c212a" stroke="#333c4a" stroke-width="1"/>
+<text x="1290.0" y="295.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="12" fill="#e8ecf2" font-weight="400" text-anchor="middle">全选</text>
+<rect x="1324.0" y="280.0" width="52.0" height="28.0" rx="9" fill="#1c212a" stroke="#333c4a" stroke-width="1"/>
+<text x="1350.0" y="295.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="12" fill="#e8ecf2" font-weight="400" text-anchor="middle">清空</text>
+<text x="404.0" y="342.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="13" fill="#e8ecf2" font-weight="650">2026-12-09</text>
+<text x="482.0" y="342.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="11" fill="#69717f" font-weight="400">16 张</text>
+<line x1="528.0" y1="337.0" x2="1376.0" y2="337.0" stroke="#272e39" stroke-width="1"/>
+<linearGradient id="gp1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(265,30%,34%)"/><stop offset="1" stop-color="hsl(356,40%,20%)"/></linearGradient>
+<clipPath id="cp2"><rect x="404.0" y="354.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp2)">
+<rect x="404.0" y="354.0" width="112" height="112" fill="url(#gp1)"/>
+<circle cx="416.3" cy="447.0" r="25.8" fill="hsl(356,45%,52%)" opacity="0.5"/>
+<circle cx="475.7" cy="367.4" r="49.3" fill="hsl(21,53%,58%)" opacity="0.5"/>
+</g>
+<rect x="404.0" y="354.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="410.0" y="360.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(190,26%,34%)"/><stop offset="1" stop-color="hsl(237,36%,20%)"/></linearGradient>
+<clipPath id="cp4"><rect x="524.0" y="354.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp4)">
+<rect x="524.0" y="354.0" width="112" height="112" fill="url(#gp3)"/>
+<circle cx="531.8" cy="433.5" r="28.0" fill="hsl(237,45%,52%)" opacity="0.5"/>
+<circle cx="591.2" cy="354.0" r="51.5" fill="hsl(262,53%,58%)" opacity="0.5"/>
+<circle cx="538.6" cy="386.5" r="37.0" fill="hsl(287,61%,64%)" opacity="0.5"/>
+<circle cx="597.9" cy="419.0" r="22.4" fill="hsl(312,69%,70%)" opacity="0.5"/>
+</g>
+<rect x="524.0" y="354.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="530.0" y="360.0" width="20.0" height="20.0" rx="6" fill="#07c160"/>
+<path d="M535.0 370.0 l3.5 3.5 l6-7" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<linearGradient id="gp5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(28,45%,34%)"/><stop offset="1" stop-color="hsl(97,55%,20%)"/></linearGradient>
+<clipPath id="cp6"><rect x="644.0" y="354.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp6)">
+<rect x="644.0" y="354.0" width="112" height="112" fill="url(#gp5)"/>
+<circle cx="710.1" cy="384.2" r="45.9" fill="hsl(97,45%,52%)" opacity="0.5"/>
+<circle cx="657.4" cy="416.7" r="31.4" fill="hsl(122,53%,58%)" opacity="0.5"/>
+<circle cx="716.8" cy="449.2" r="54.9" fill="hsl(147,61%,64%)" opacity="0.5"/>
+</g>
+<rect x="644.0" y="354.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="650.0" y="360.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp7" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(28,45%,34%)"/><stop offset="1" stop-color="hsl(121,55%,20%)"/></linearGradient>
+<clipPath id="cp8"><rect x="764.0" y="354.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp8)">
+<rect x="764.0" y="354.0" width="112" height="112" fill="url(#gp7)"/>
+<circle cx="767.4" cy="420.1" r="30.2" fill="hsl(121,45%,52%)" opacity="0.5"/>
+<circle cx="826.7" cy="452.6" r="53.8" fill="hsl(146,53%,58%)" opacity="0.5"/>
+<circle cx="774.1" cy="373.0" r="39.2" fill="hsl(171,61%,64%)" opacity="0.5"/>
+</g>
+<rect x="764.0" y="354.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="770.0" y="360.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp9" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(190,26%,34%)"/><stop offset="1" stop-color="hsl(315,36%,20%)"/></linearGradient>
+<clipPath id="cp10"><rect x="884.0" y="354.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp10)">
+<rect x="884.0" y="354.0" width="112" height="112" fill="url(#gp9)"/>
+<circle cx="979.2" cy="359.6" r="54.9" fill="hsl(315,45%,52%)" opacity="0.5"/>
+<circle cx="926.6" cy="392.1" r="40.3" fill="hsl(340,53%,58%)" opacity="0.5"/>
+<circle cx="985.9" cy="424.6" r="25.8" fill="hsl(5,61%,64%)" opacity="0.5"/>
+<circle cx="933.3" cy="457.0" r="49.3" fill="hsl(30,69%,70%)" opacity="0.5"/>
+</g>
+<rect x="884.0" y="354.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="890.0" y="360.0" width="20.0" height="20.0" rx="6" fill="#07c160"/>
+<path d="M895.0 370.0 l3.5 3.5 l6-7" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<linearGradient id="gp11" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(190,26%,34%)"/><stop offset="1" stop-color="hsl(261,36%,20%)"/></linearGradient>
+<clipPath id="cp12"><rect x="1004.0" y="354.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp12)">
+<rect x="1004.0" y="354.0" width="112" height="112" fill="url(#gp11)"/>
+<circle cx="1061.1" cy="357.4" r="50.4" fill="hsl(261,45%,52%)" opacity="0.5"/>
+<circle cx="1008.5" cy="389.8" r="35.8" fill="hsl(286,53%,58%)" opacity="0.5"/>
+<circle cx="1067.8" cy="422.3" r="21.3" fill="hsl(311,61%,64%)" opacity="0.5"/>
+<circle cx="1015.2" cy="454.8" r="44.8" fill="hsl(336,69%,70%)" opacity="0.5"/>
+</g>
+<rect x="1004.0" y="354.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="1010.0" y="360.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp13" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(150,28%,34%)"/><stop offset="1" stop-color="hsl(224,38%,20%)"/></linearGradient>
+<clipPath id="cp14"><rect x="1124.0" y="354.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp14)">
+<rect x="1124.0" y="354.0" width="112" height="112" fill="url(#gp13)"/>
+<circle cx="1206.9" cy="378.6" r="49.3" fill="hsl(224,45%,52%)" opacity="0.5"/>
+<circle cx="1154.2" cy="411.1" r="34.7" fill="hsl(249,53%,58%)" opacity="0.5"/>
+<circle cx="1213.6" cy="443.6" r="20.2" fill="hsl(274,61%,64%)" opacity="0.5"/>
+<circle cx="1161.0" cy="364.1" r="43.7" fill="hsl(299,69%,70%)" opacity="0.5"/>
+</g>
+<rect x="1124.0" y="354.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="1130.0" y="360.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp15" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(150,28%,34%)"/><stop offset="1" stop-color="hsl(248,38%,20%)"/></linearGradient>
+<clipPath id="cp16"><rect x="1244.0" y="354.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp16)">
+<rect x="1244.0" y="354.0" width="112" height="112" fill="url(#gp15)"/>
+<circle cx="1264.2" cy="414.5" r="33.6" fill="hsl(248,45%,52%)" opacity="0.5"/>
+<circle cx="1323.5" cy="447.0" r="57.1" fill="hsl(273,53%,58%)" opacity="0.5"/>
+<circle cx="1270.9" cy="367.4" r="42.6" fill="hsl(298,61%,64%)" opacity="0.5"/>
+<circle cx="1330.2" cy="399.9" r="28.0" fill="hsl(323,69%,70%)" opacity="0.5"/>
+</g>
+<rect x="1244.0" y="354.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="1250.0" y="360.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp17" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(265,30%,34%)"/><stop offset="1" stop-color="hsl(8,40%,20%)"/></linearGradient>
+<clipPath id="cp18"><rect x="404.0" y="474.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp18)">
+<rect x="404.0" y="474.0" width="112" height="112" fill="url(#gp17)"/>
+<circle cx="441.0" cy="528.9" r="37.0" fill="hsl(8,45%,52%)" opacity="0.5"/>
+<circle cx="500.3" cy="561.4" r="22.4" fill="hsl(33,53%,58%)" opacity="0.5"/>
+</g>
+<rect x="404.0" y="474.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="410.0" y="480.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp19" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(265,30%,34%)"/><stop offset="1" stop-color="hsl(32,40%,20%)"/></linearGradient>
+<clipPath id="cp20"><rect x="524.0" y="474.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp20)">
+<rect x="524.0" y="474.0" width="112" height="112" fill="url(#gp19)"/>
+<circle cx="610.2" cy="564.7" r="21.3" fill="hsl(32,45%,52%)" opacity="0.5"/>
+<circle cx="557.6" cy="485.2" r="44.8" fill="hsl(57,53%,58%)" opacity="0.5"/>
+</g>
+<rect x="524.0" y="474.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="530.0" y="480.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp21" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(205,32%,34%)"/><stop offset="1" stop-color="hsl(257,42%,20%)"/></linearGradient>
+<clipPath id="cp22"><rect x="644.0" y="474.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp22)">
+<rect x="644.0" y="474.0" width="112" height="112" fill="url(#gp21)"/>
+<circle cx="668.6" cy="547.9" r="31.4" fill="hsl(257,45%,52%)" opacity="0.5"/>
+<circle cx="728.0" cy="580.4" r="54.9" fill="hsl(282,53%,58%)" opacity="0.5"/>
+</g>
+<rect x="644.0" y="474.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="650.0" y="480.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp23" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(12,40%,34%)"/><stop offset="1" stop-color="hsl(54,50%,20%)"/></linearGradient>
+<clipPath id="cp24"><rect x="764.0" y="474.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp24)">
+<rect x="764.0" y="474.0" width="112" height="112" fill="url(#gp23)"/>
+<circle cx="867.0" cy="559.1" r="24.6" fill="hsl(54,45%,52%)" opacity="0.5"/>
+<circle cx="814.4" cy="479.6" r="48.2" fill="hsl(79,53%,58%)" opacity="0.5"/>
+<circle cx="873.8" cy="512.1" r="33.6" fill="hsl(104,61%,64%)" opacity="0.5"/>
+</g>
+<rect x="764.0" y="474.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="770.0" y="480.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp25" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(28,45%,34%)"/><stop offset="1" stop-color="hsl(85,55%,20%)"/></linearGradient>
+<clipPath id="cp26"><rect x="884.0" y="474.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp26)">
+<rect x="884.0" y="474.0" width="112" height="112" fill="url(#gp25)"/>
+<circle cx="925.4" cy="542.3" r="34.7" fill="hsl(85,45%,52%)" opacity="0.5"/>
+<circle cx="984.8" cy="574.8" r="20.2" fill="hsl(110,53%,58%)" opacity="0.5"/>
+<circle cx="932.2" cy="495.3" r="43.7" fill="hsl(135,61%,64%)" opacity="0.5"/>
+</g>
+<rect x="884.0" y="474.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="890.0" y="480.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp27" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(28,45%,34%)"/><stop offset="1" stop-color="hsl(109,55%,20%)"/></linearGradient>
+<clipPath id="cp28"><rect x="1004.0" y="474.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp28)">
+<rect x="1004.0" y="474.0" width="112" height="112" fill="url(#gp27)"/>
+<circle cx="1094.7" cy="578.2" r="57.1" fill="hsl(109,45%,52%)" opacity="0.5"/>
+<circle cx="1042.1" cy="498.6" r="42.6" fill="hsl(134,53%,58%)" opacity="0.5"/>
+<circle cx="1101.4" cy="531.1" r="28.0" fill="hsl(159,61%,64%)" opacity="0.5"/>
+</g>
+<rect x="1004.0" y="474.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="1010.0" y="480.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp29" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(150,28%,34%)"/><stop offset="1" stop-color="hsl(236,38%,20%)"/></linearGradient>
+<clipPath id="cp30"><rect x="1124.0" y="474.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp30)">
+<rect x="1124.0" y="474.0" width="112" height="112" fill="url(#gp29)"/>
+<circle cx="1231.5" cy="572.6" r="22.4" fill="hsl(236,45%,52%)" opacity="0.5"/>
+<circle cx="1178.9" cy="493.0" r="45.9" fill="hsl(261,53%,58%)" opacity="0.5"/>
+<circle cx="1126.2" cy="525.5" r="31.4" fill="hsl(286,61%,64%)" opacity="0.5"/>
+<circle cx="1185.6" cy="558.0" r="54.9" fill="hsl(311,69%,70%)" opacity="0.5"/>
+</g>
+<rect x="1124.0" y="474.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="1130.0" y="480.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp31" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(150,28%,34%)"/><stop offset="1" stop-color="hsl(260,38%,20%)"/></linearGradient>
+<clipPath id="cp32"><rect x="1244.0" y="474.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp32)">
+<rect x="1244.0" y="474.0" width="112" height="112" fill="url(#gp31)"/>
+<circle cx="1288.8" cy="496.4" r="44.8" fill="hsl(260,45%,52%)" opacity="0.5"/>
+<circle cx="1348.2" cy="528.9" r="30.2" fill="hsl(285,53%,58%)" opacity="0.5"/>
+<circle cx="1295.5" cy="561.4" r="53.8" fill="hsl(310,61%,64%)" opacity="0.5"/>
+<circle cx="1354.9" cy="481.8" r="39.2" fill="hsl(335,69%,70%)" opacity="0.5"/>
+</g>
+<rect x="1244.0" y="474.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="1250.0" y="480.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<text x="404.0" y="616.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="13" fill="#e8ecf2" font-weight="650">2026-12-08</text>
+<text x="482.0" y="616.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="11" fill="#69717f" font-weight="400">14 张</text>
+<line x1="528.0" y1="611.0" x2="1376.0" y2="611.0" stroke="#272e39" stroke-width="1"/>
+<linearGradient id="gp33" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(205,32%,34%)"/><stop offset="1" stop-color="hsl(257,42%,20%)"/></linearGradient>
+<clipPath id="cp34"><rect x="404.0" y="628.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp34)">
+<rect x="404.0" y="628.0" width="112" height="112" fill="url(#gp33)"/>
+<circle cx="428.6" cy="701.9" r="31.4" fill="hsl(257,45%,52%)" opacity="0.5"/>
+<circle cx="488.0" cy="734.4" r="54.9" fill="hsl(282,53%,58%)" opacity="0.5"/>
+</g>
+<rect x="404.0" y="628.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="410.0" y="634.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp35" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(28,45%,34%)"/><stop offset="1" stop-color="hsl(109,55%,20%)"/></linearGradient>
+<clipPath id="cp36"><rect x="524.0" y="628.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp36)">
+<rect x="524.0" y="628.0" width="112" height="112" fill="url(#gp35)"/>
+<circle cx="614.7" cy="732.2" r="57.1" fill="hsl(109,45%,52%)" opacity="0.5"/>
+<circle cx="562.1" cy="652.6" r="42.6" fill="hsl(134,53%,58%)" opacity="0.5"/>
+<circle cx="621.4" cy="685.1" r="28.0" fill="hsl(159,61%,64%)" opacity="0.5"/>
+</g>
+<rect x="524.0" y="628.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="530.0" y="634.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp37" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(150,28%,34%)"/><stop offset="1" stop-color="hsl(236,38%,20%)"/></linearGradient>
+<clipPath id="cp38"><rect x="644.0" y="628.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp38)">
+<rect x="644.0" y="628.0" width="112" height="112" fill="url(#gp37)"/>
+<circle cx="751.5" cy="726.6" r="22.4" fill="hsl(236,45%,52%)" opacity="0.5"/>
+<circle cx="698.9" cy="647.0" r="45.9" fill="hsl(261,53%,58%)" opacity="0.5"/>
+<circle cx="646.2" cy="679.5" r="31.4" fill="hsl(286,61%,64%)" opacity="0.5"/>
+<circle cx="705.6" cy="712.0" r="54.9" fill="hsl(311,69%,70%)" opacity="0.5"/>
+</g>
+<rect x="644.0" y="628.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="650.0" y="634.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp39" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(190,26%,34%)"/><stop offset="1" stop-color="hsl(249,36%,20%)"/></linearGradient>
+<clipPath id="cp40"><rect x="764.0" y="628.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp40)">
+<rect x="764.0" y="628.0" width="112" height="112" fill="url(#gp39)"/>
+<circle cx="796.5" cy="669.4" r="39.2" fill="hsl(249,45%,52%)" opacity="0.5"/>
+<circle cx="855.8" cy="701.9" r="24.6" fill="hsl(274,53%,58%)" opacity="0.5"/>
+<circle cx="803.2" cy="734.4" r="48.2" fill="hsl(299,61%,64%)" opacity="0.5"/>
+<circle cx="862.6" cy="654.9" r="33.6" fill="hsl(324,69%,70%)" opacity="0.5"/>
+</g>
+<rect x="764.0" y="628.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="770.0" y="634.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp41" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(12,40%,34%)"/><stop offset="1" stop-color="hsl(120,50%,20%)"/></linearGradient>
+<clipPath id="cp42"><rect x="884.0" y="628.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp42)">
+<rect x="884.0" y="628.0" width="112" height="112" fill="url(#gp41)"/>
+<circle cx="937.8" cy="677.3" r="40.3" fill="hsl(120,45%,52%)" opacity="0.5"/>
+<circle cx="885.1" cy="709.8" r="25.8" fill="hsl(145,53%,58%)" opacity="0.5"/>
+<circle cx="944.5" cy="630.2" r="49.3" fill="hsl(170,61%,64%)" opacity="0.5"/>
+</g>
+<rect x="884.0" y="628.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="890.0" y="634.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp43" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(28,45%,34%)"/><stop offset="1" stop-color="hsl(133,55%,20%)"/></linearGradient>
+<clipPath id="cp44"><rect x="1004.0" y="628.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp44)">
+<rect x="1004.0" y="628.0" width="112" height="112" fill="url(#gp43)"/>
+<circle cx="1032.0" cy="656.0" r="41.4" fill="hsl(133,45%,52%)" opacity="0.5"/>
+<circle cx="1091.4" cy="688.5" r="26.9" fill="hsl(158,53%,58%)" opacity="0.5"/>
+<circle cx="1038.7" cy="721.0" r="50.4" fill="hsl(183,61%,64%)" opacity="0.5"/>
+</g>
+<rect x="1004.0" y="628.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="1010.0" y="634.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp45" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(28,45%,34%)"/><stop offset="1" stop-color="hsl(85,55%,20%)"/></linearGradient>
+<clipPath id="cp46"><rect x="1124.0" y="628.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp46)">
+<rect x="1124.0" y="628.0" width="112" height="112" fill="url(#gp45)"/>
+<circle cx="1165.4" cy="696.3" r="34.7" fill="hsl(85,45%,52%)" opacity="0.5"/>
+<circle cx="1224.8" cy="728.8" r="20.2" fill="hsl(110,53%,58%)" opacity="0.5"/>
+<circle cx="1172.2" cy="649.3" r="43.7" fill="hsl(135,61%,64%)" opacity="0.5"/>
+</g>
+<rect x="1124.0" y="628.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="1130.0" y="634.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp47" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(12,40%,34%)"/><stop offset="1" stop-color="hsl(132,50%,20%)"/></linearGradient>
+<clipPath id="cp48"><rect x="1244.0" y="628.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp48)">
+<rect x="1244.0" y="628.0" width="112" height="112" fill="url(#gp47)"/>
+<circle cx="1322.4" cy="639.2" r="51.5" fill="hsl(132,45%,52%)" opacity="0.5"/>
+<circle cx="1269.8" cy="671.7" r="37.0" fill="hsl(157,53%,58%)" opacity="0.5"/>
+<circle cx="1329.1" cy="704.2" r="22.4" fill="hsl(182,61%,64%)" opacity="0.5"/>
+</g>
+<rect x="1244.0" y="628.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="1250.0" y="634.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp49" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(12,40%,34%)"/><stop offset="1" stop-color="hsl(54,50%,20%)"/></linearGradient>
+<clipPath id="cp50"><rect x="404.0" y="748.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp50)">
+<rect x="404.0" y="748.0" width="112" height="112" fill="url(#gp49)"/>
+<circle cx="507.0" cy="833.1" r="24.6" fill="hsl(54,45%,52%)" opacity="0.5"/>
+<circle cx="454.4" cy="753.6" r="48.2" fill="hsl(79,53%,58%)" opacity="0.5"/>
+<circle cx="513.8" cy="786.1" r="33.6" fill="hsl(104,61%,64%)" opacity="0.5"/>
+</g>
+<rect x="404.0" y="748.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="410.0" y="754.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp51" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(205,32%,34%)"/><stop offset="1" stop-color="hsl(269,42%,20%)"/></linearGradient>
+<clipPath id="cp52"><rect x="524.0" y="748.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp52)">
+<rect x="524.0" y="748.0" width="112" height="112" fill="url(#gp51)"/>
+<circle cx="573.3" cy="783.8" r="42.6" fill="hsl(269,45%,52%)" opacity="0.5"/>
+<circle cx="632.6" cy="816.3" r="28.0" fill="hsl(294,53%,58%)" opacity="0.5"/>
+</g>
+<rect x="524.0" y="748.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="530.0" y="754.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp53" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(12,40%,34%)"/><stop offset="1" stop-color="hsl(66,50%,20%)"/></linearGradient>
+<clipPath id="cp54"><rect x="644.0" y="748.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp54)">
+<rect x="644.0" y="748.0" width="112" height="112" fill="url(#gp53)"/>
+<circle cx="659.7" cy="795.0" r="35.8" fill="hsl(66,45%,52%)" opacity="0.5"/>
+<circle cx="719.0" cy="827.5" r="21.3" fill="hsl(91,53%,58%)" opacity="0.5"/>
+<circle cx="666.4" cy="748.0" r="44.8" fill="hsl(116,61%,64%)" opacity="0.5"/>
+</g>
+<rect x="644.0" y="748.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="650.0" y="754.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp55" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(28,45%,34%)"/><stop offset="1" stop-color="hsl(97,55%,20%)"/></linearGradient>
+<clipPath id="cp56"><rect x="764.0" y="748.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp56)">
+<rect x="764.0" y="748.0" width="112" height="112" fill="url(#gp55)"/>
+<circle cx="830.1" cy="778.2" r="45.9" fill="hsl(97,45%,52%)" opacity="0.5"/>
+<circle cx="777.4" cy="810.7" r="31.4" fill="hsl(122,53%,58%)" opacity="0.5"/>
+<circle cx="836.8" cy="843.2" r="54.9" fill="hsl(147,61%,64%)" opacity="0.5"/>
+</g>
+<rect x="764.0" y="748.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="770.0" y="754.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp57" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(28,45%,34%)"/><stop offset="1" stop-color="hsl(121,55%,20%)"/></linearGradient>
+<clipPath id="cp58"><rect x="884.0" y="748.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp58)">
+<rect x="884.0" y="748.0" width="112" height="112" fill="url(#gp57)"/>
+<circle cx="887.4" cy="814.1" r="30.2" fill="hsl(121,45%,52%)" opacity="0.5"/>
+<circle cx="946.7" cy="846.6" r="53.8" fill="hsl(146,53%,58%)" opacity="0.5"/>
+<circle cx="894.1" cy="767.0" r="39.2" fill="hsl(171,61%,64%)" opacity="0.5"/>
+</g>
+<rect x="884.0" y="748.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="890.0" y="754.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<linearGradient id="gp59" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(265,30%,34%)"/><stop offset="1" stop-color="hsl(356,40%,20%)"/></linearGradient>
+<clipPath id="cp60"><rect x="1004.0" y="748.0" width="112" height="112" rx="8"/></clipPath>
+<g clip-path="url(#cp60)">
+<rect x="1004.0" y="748.0" width="112" height="112" fill="url(#gp59)"/>
+<circle cx="1016.3" cy="841.0" r="25.8" fill="hsl(356,45%,52%)" opacity="0.5"/>
+<circle cx="1075.7" cy="761.4" r="49.3" fill="hsl(21,53%,58%)" opacity="0.5"/>
+</g>
+<rect x="1004.0" y="748.0" width="112" height="112" rx="8" fill="none" stroke="#272e39"/>
+<rect x="1010.0" y="754.0" width="20.0" height="20.0" rx="6" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.85)" stroke-width="2" opacity="0.75"/>
+<rect x="404.0" y="882.0" width="972.0" height="56.0" rx="12" fill="#161a20" stroke="#272e39" stroke-width="1"/>
+<rect x="418.0" y="895.0" width="620.0" height="30.0" rx="9" fill="#1c212a" stroke="#333c4a" stroke-width="1"/>
+<text x="432.0" y="910.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="12" fill="#8992a3" font-weight="400">D:\导出\产品需求讨论群</text>
+<rect x="1052.0" y="895.0" width="86.0" height="30.0" rx="9" fill="#1c212a" stroke="#333c4a" stroke-width="1"/>
+<text x="1095.0" y="910.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="12" fill="#e8ecf2" font-weight="400" text-anchor="middle">选择目录</text>
+<rect x="1148.0" y="895.0" width="214.0" height="30.0" rx="9" fill="#07c160"/>
+<text x="1255.0" y="910.0" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Segoe UI',sans-serif" font-size="12" fill="#04220f" font-weight="600" text-anchor="middle">导出原图 + 视频</text>
+</svg>

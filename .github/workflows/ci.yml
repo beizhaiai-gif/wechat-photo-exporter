@@ -1,0 +1,60 @@
+name: privacy-guard
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  guard:
+    name: 隐私与出站请求检查
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 扫描本次变更
+        run: |
+          set -o pipefail
+          python scripts/guard.py --strict
+
+      - name: 确认没有出站网络依赖
+        run: |
+          echo "== requirements.txt 里不应出现网络库 =="
+          cat requirements.txt
+          if grep -Ei '^(requests|httpx|aiohttp|urllib3|websocket)' requirements.txt; then
+            echo "::error::依赖里出现网络库，本项目必须保持纯本地"
+            exit 1
+          fi
+          echo "OK：无网络库"
+
+  syntax:
+    name: 语法检查
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Python 语法
+        run: |
+          python -m compileall -q app.py server.py core.py wcdb.py make_icon.py scripts/guard.py
+          echo "OK"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: 前端内联 JS 语法
+        run: |
+          python -c 'import re,pathlib;h=pathlib.Path("web/index.html").read_text(encoding="utf-8");b=re.findall("<script>(.*?)</script>",h,re.S);assert b,"no inline script";pathlib.Path("_inline.js").write_text("\n".join(b),encoding="utf-8");print(len(b),"blocks")'
+          node --check _inline.js
+          echo "OK"

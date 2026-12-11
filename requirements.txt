@@ -1,0 +1,6 @@
+pycryptodome
+pillow
+pywebview
+zstandard
+av
+pyinstaller

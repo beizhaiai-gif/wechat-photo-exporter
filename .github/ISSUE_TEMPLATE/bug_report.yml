@@ -1,0 +1,89 @@
+name: "Bug 报告 / Bug Report"
+description: "程序跑不起来、图片解不出、名字显示错"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## ⚠️ 提交前必读
+
+        **不要上传任何真实聊天截图、`.dat` 样本、数据库文件。**
+        提截图前必须把左侧会话列表、顶部账号卡片、头像、群名全部打码。
+        需要说明图片问题时，描述文件头十六进制即可，不要传原文件。
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 我确认内容里没有真实好友名、群名、手机号、头像、聊天内容
+          required: true
+        - label: 我已在 README 的「已知限制」里找过，这不是预期行为
+          required: true
+
+  - type: input
+    id: wechat-ver
+    attributes:
+      label: 微信版本
+      description: "微信 → 设置 → 关于，例如 4.2.1.11"
+      placeholder: "4.2.1.11"
+    validations:
+      required: true
+
+  - type: input
+    id: app-ver
+    attributes:
+      label: 本程序版本
+      description: "取安装包文件名里的版本号，或 /api/state 的返回"
+      placeholder: "1.0.5"
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: 系统
+      placeholder: "Windows 11 23H2"
+    validations:
+      required: true
+
+  - type: textarea
+    id: what
+    attributes:
+      label: 现象
+      description: 具体发生了什么，越具体越好
+      placeholder: |
+        打开某个群，前 60 张能看到，第 61 张开始是一堆灰格子。
+        隔一段时间重开又好了。
+    validations:
+      required: true
+
+  - type: textarea
+    id: expect
+    attributes:
+      label: 期望
+      placeholder: 应该全部能显示
+    validations:
+      required: true
+
+  - type: textarea
+    id: diag
+    attributes:
+      label: 诊断信息（可选但强烈建议）
+      description: |
+        浏览器模式下访问以下接口，把返回贴进来。**已不含账号名等敏感信息**：
+        - `http://127.0.0.1:8765/api/env`
+        - `http://127.0.0.1:8765/api/diag_images`
+      render: json
+    validations:
+      required: false
+
+  - type: textarea
+    id: log
+    attributes:
+      label: 控制台输出（可选）
+      description: 用 `python server.py` 启动可以看到日志。贴之前确认没有真实路径和账号名
+      render: shell
+    validations:
+      required: false
