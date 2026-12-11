@@ -84,7 +84,8 @@ GitHub → Releases → Draft a new release：
 - Tag 选刚推的 `v1.0.5`
 - 标题 `v1.0.5`
 - 正文从 `CHANGELOG.md` 对应小节复制
-- **附件只传**：`微信图片整理_安装包_v1.0.5.exe`
+- **附件只传**：`WeChatPhotoExporter-v1.0.5-Setup.exe`
+  > 资产名必须是 ASCII。GitHub 上传时会丢弃非 ASCII 字符，`微信图片整理_安装包_v1.0.5.exe` 会变成 `_._v1.0.5.exe`。
 - **不要传**：源码 zip（GitHub 自动生成）、`dist/` 里的裸 exe（安装包已含）
 
 写完勾上 `Set as the latest release`。
@@ -94,7 +95,7 @@ GitHub → Releases → Draft a new release：
 发出去之前，在干净环境（或至少换一个用户目录）装一遍：
 
 ```powershell
-$p = Start-Process "installer\微信图片整理_安装包_v1.0.5.exe" `
+$p = Start-Process "installer\WeChatPhotoExporter-v1.0.5-Setup.exe" `
   -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART','/TASKS="desktopicon"' `
   -PassThru -Wait
 $p.ExitCode

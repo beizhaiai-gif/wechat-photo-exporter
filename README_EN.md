@@ -97,7 +97,7 @@ Not everyone needs it. But in these situations it beats scrolling through chat h
 
 ### Option 1: Installer (recommended)
 
-1. Download the latest `微信图片整理_安装包_vX.Y.Z.exe` from [Releases](../../releases)
+1. Download the latest `WeChatPhotoExporter-vX.Y.Z-Setup.exe` from [Releases](../../releases)
 2. Run it — installs per-user, **no admin rights needed**
 3. Keep WeChat **logged in**, then launch the app from the Start menu or desktop
 4. First launch initializes and syncs; wait 5–10 seconds

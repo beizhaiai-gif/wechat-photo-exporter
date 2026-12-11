@@ -19,6 +19,8 @@ if exist "%LOCALAPPDATA%\Programs\Inno Setup 7\ISCC.exe" (
 echo [4/4] 复制到桌面...
 copy /y "dist\微信图片整理.exe" "%USERPROFILE%\Desktop\微信图片整理.exe" >nul || goto :fail
 copy /y "installer\微信图片整理_安装包_v1.0.5.exe" "%USERPROFILE%\Desktop\" >nul
+rem 另存一份 ASCII 名，供 GitHub Release 上传（非 ASCII 名会被 GitHub 丢弃）
+copy /y "installer\微信图片整理_安装包_v1.0.5.exe" "installer\WeChatPhotoExporter-v1.0.5-Setup.exe" >nul
 echo.
 echo 完成。桌面已更新：微信图片整理.exe
 pause
