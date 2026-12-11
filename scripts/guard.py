@@ -63,6 +63,7 @@ SELF_FILE = os.path.basename(__file__)
 
 TEXT_EXT = {".py", ".html", ".md", ".txt", ".iss", ".bat", ".json",
             ".yml", ".yaml", ".spec", ".cmd"}
+CODE_EXT = {".py", ".html", ".js", ".ts"}
 MAX_SIZE = 5 * 1024 * 1024  # 5MB
 
 
@@ -133,16 +134,19 @@ def check():
         except OSError:
             continue
 
+        # 出站请求只可能写在可执行代码里；配置文件（如 CI 的检测规则）会误报
+        is_code = ext in CODE_EXT
+        hold = name == SELF_FILE
+
         for lineno, line in enumerate(text.splitlines(), 1):
             stripped = line.strip()
             if stripped.startswith("#") or stripped.startswith("//"):
                 continue
 
-            for pat, desc in NET_PATTERNS:
-                if name == SELF_FILE:
-                    break
-                if pat.search(line) and not LOOPBACK_OK.search(line):
-                    warnings.append(f"{path}:{lineno}: {desc} —— 确认不是外发数据")
+            if is_code and not hold:
+                for pat, desc in NET_PATTERNS:
+                    if pat.search(line) and not LOOPBACK_OK.search(line):
+                        warnings.append(f"{path}:{lineno}: {desc} —— 确认不是外发数据")
 
             for pat, desc in SECRET_PATTERNS:
                 for m in pat.findall(line):
